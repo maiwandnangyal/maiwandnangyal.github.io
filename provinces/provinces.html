@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inflation across Afghanistan's provinces</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="provinces.css?v=20261208011130">
+</head>
+<body>
+<figure class="viz-root" data-v="20261208011130">
+  <figcaption>
+    <h2>Afghanistan's provinces left deflation together, but prices now rise at very different speeds</h2>
+    <p class="subtitle"></p>
+  </figcaption>
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="View">
+      <button role="tab" data-v="map" aria-selected="true">Map</button>
+      <button role="tab" data-v="spread" aria-selected="false">How far apart</button>
+      <button role="tab" data-v="prices" aria-selected="false">Price gaps</button>
+      <button role="tab" data-v="gaps" aria-selected="false">Gaps over time</button>
+    </div>
+    <div class="controls">
+      <label class="sel">Prices of <select class="series">
+        <option value="overall">all items</option><option value="food">food</option><option value="nonfood">non-food</option>
+      </select></label>
+    </div>
+  </div>
+  <div class="stats"></div>
+  <div class="slider"><input type="range" class="month" aria-label="Month"><span class="mlab"></span></div>
+  <div class="legend"></div>
+  <div class="chart" role="img" aria-label="Annual inflation by province in Afghanistan"></div>
+  <div class="tooltip" hidden></div>
+  <p class="source"></p>
+</figure>
+<script src="/lib/d3.v7.9.0.min.js"></script>
+<script src="provinces.js?v=20261208011130"></script>
+</body>
+</html>

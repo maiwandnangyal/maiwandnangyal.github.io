@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The afghani and prices in Kabul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="passthrough.css?v=20261208011034">
+</head>
+<body>
+<figure class="viz-root" data-v="20261208011034">
+  <figcaption>
+    <h2>Since 2021, swings in the afghani reach prices in Kabul</h2>
+    <p class="subtitle"></p>
+  </figcaption>
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="View">
+      <button role="tab" data-v="levels" aria-selected="true">Prices and the afghani</button>
+      <button role="tab" data-v="pt" aria-selected="false">How much passes through</button>
+      <button role="tab" data-v="items" aria-selected="false">By item</button>
+      <button role="tab" data-v="cost" aria-selected="false">What things cost</button>
+    </div>
+    <label class="sel sel-series" hidden>Prices of <select class="series" aria-label="Prices of">
+      <option value="cpi">all items</option><option value="imported">imported goods</option><option value="local">local goods and services</option>
+    </select></label>
+    <span class="sel sel-cost" hidden><label>Price of <select class="item" aria-label="Item"></select></label>
+      <span class="cur" role="group" aria-label="Currency"><button data-c="afn" aria-pressed="true">Afghanis</button><button data-c="usd" aria-pressed="false">US dollars</button></span></span>
+  </div>
+  <div class="stats"></div>
+  <div class="legend"></div>
+  <div class="chart" role="img" aria-label="Chart of Kabul consumer prices and the afghani exchange rate"></div>
+  <p class="note" hidden></p>
+  <div class="tooltip" hidden></div>
+  <p class="source"></p>
+</figure>
+<script src="/lib/d3.v7.9.0.min.js"></script>
+<script src="passthrough.js?v=20261208011034"></script>
+</body>
+</html>
